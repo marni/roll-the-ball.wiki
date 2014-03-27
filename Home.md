@@ -12,6 +12,6 @@ There projects for example01 to example03 work as a simple guide to get OpenGL r
 The sdl_example is the first basic example that uses [libSDL](http://www.libsdl.org/), which offers portability of the code to other platforms, and the ability to run demos on: MacOSX, iOS, Android and Windows. 
 
 Building roll the ball on: 
-* [Android](android_build) with AndroidStudio
+* [Android](Building-for-Android) with AndroidStudio
 * [iOS](Building-for-iOS) with XCode
 * [Windows](Building-on-Windows) with Visual Studio
