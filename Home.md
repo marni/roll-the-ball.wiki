@@ -13,5 +13,5 @@ The sdl_example is the first basic example that uses [libSDL](http://www.libsdl.
 
 Building roll the ball on: 
 * [Android](android_build) with AndroidStudio
-* [iOS](Build-on-iOS) with XCode
+* [iOS](Building-for-iOS) with XCode
 * [Windows](Building-on-Windows) with Visual Studio
