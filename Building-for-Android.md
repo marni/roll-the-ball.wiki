@@ -19,7 +19,7 @@
 * Compile all C/C++ code, by running `ndk-build`. This should compile all native code and generate the binary version of the SDL2 and the ball code.
 
 ```
-$ cd sdl_example/Android
+$ cd sdl_simple/Android
 $ ndk-build
 ```
 
