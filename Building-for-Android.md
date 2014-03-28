@@ -12,9 +12,9 @@
     * ant
 
 
-* Go to Android folder in sdl_example, and copy, or make a symbolic link to SDL so that it looks like that:
+* Go to Android folder in sdl_simple, and copy, or make a symbolic link to SDL so that it looks like that:
 
-`sdl_example/Android/jni/SDL`
+`sdl_simple/Android/jni/SDL`
 
 * Compile all C/C++ code, by running `ndk-build`. This should compile all native code and generate the binary version of the SDL2 and the ball code.
 
