@@ -2,6 +2,12 @@
 
 Roll the ball is a collaborative platform to explore visualisation techniques for geographic systems.
 
+## Table of contents
+
+* [Ball games list](Ball-games)
+* [Ideas](Ideas)
+
+
 ## Building examples 01 to 03
 
 There projects for example01 to example03 work as a simple guide to get OpenGL rendering going on an Android platform and these should be self-explanatory. These use Eclipse and should work out of the box after checkout.
